@@ -28,6 +28,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 下面分享一组 Elon Musk 的工作生活状态数据：
 
+原文：
 `
 Elon Musk
 Working over 80 hours a week, sometimes pushing 100 to 120.
@@ -41,6 +42,18 @@ Temporarily losing peripheral vision due to excessive consumption of Red Bull.
 Stress from frequent failures and Wall Street investor predictions.
 Age while approaching 50.
 `
+Google 机器翻译：
+`伊隆·马斯克（Elon Musk）
+每周工作80个小时以上，有时会增加100到120。
+多次在工厂车间或办公桌下睡觉。
+每天少于七个小时的睡眠（人们可以在夜间随时唤醒他以解决问题）。
+经常在全国旅行。
+整整一周没有离开特斯拉工厂！
+没有时间陪伴朋友或家人。
+服用安必恩（药物）入睡。
+由于过度消耗红牛，暂时失去了周围的视力。
+频繁失败和华尔街投资者预测带来的压力。
+年龄接近50岁。`
 
 **总结（Conclusion）**
 
