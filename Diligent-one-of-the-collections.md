@@ -63,6 +63,17 @@ Google 机器翻译：
 
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Amazon-CEO-Jeff%20Bezo-2020-08-18.png" width=300 alt="Jeff Bezos" align=right>
 
+杰夫·贝佐斯（Jeff Bezos）曾经说过，在他面试求职者的过程中，他往往会要求候选人 work hard, long, smart， 求职者想要加入Amazon团队必须满足这三项基本要求。
+
+自亚马逊成立以来的24年间，首席执行官杰夫·贝佐斯（Jeff Bezos）见证了他的公司从一家中等规模的在线书店成长为全球最有价值的公司之一。
+
+早在1997年，贝索斯就已经对他的年轻公司寄予厚望。 贝佐斯在致亚马逊股东的年度信件中描述了他所期望招募的符合Amazon团队标准的候选人。
+
+
+以下原文引用自 Businessinsider.com, 文章作者 Mark Abadi 写作于 Aug 13, 2018, 1:02 AM。 Salute to Mark Abadi!
+
+原文链接 https://www.businessinsider.com/jeff-bezos-amazon-employees-work-styles-2018-8
+
 `
 Jeff Bezos once said that in job interviews he told candidates of 3 ways to work — and that you have to do all 3 at Amazon
 
