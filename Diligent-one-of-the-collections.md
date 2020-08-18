@@ -61,6 +61,8 @@ Google 机器翻译：
 
 **Inspired by Jeff Bezos**
 
+![Jeff Bezos](https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Amazon-CEO-Jeff%20Bezo-2020-08-18.png)
+
 `
 Jeff Bezos once said that in job interviews he told candidates of 3 ways to work — and that you have to do all 3 at Amazon
 
