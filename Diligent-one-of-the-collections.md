@@ -96,7 +96,7 @@ He continued: "Such things aren't meant to be easy. We are incredibly fortunate 
 
 **Inspired by Albert Einstein**
 
-<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Albert-Einstein-Proverbs-2020.jpeg" width=300 alt="Jeff Bezos" align=right>
+<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Albert-Einstein-2020-08.png" width=300 alt="Jeff Bezos" align=right>
 
 
 When Einstein was young, he spent countless hours building houses of cards up to 14 stories, while other children would give up at 4 stories.
