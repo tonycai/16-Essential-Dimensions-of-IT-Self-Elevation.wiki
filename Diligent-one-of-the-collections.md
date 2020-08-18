@@ -23,7 +23,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **鱼与熊掌不能兼得。** 我认为工作、学习成长和生活是不能区分开的。那么生活与工作怎么做到平衡？在过去，经常被小伙伴问到类似的问题。我的答案是 To figure out what your really love to do. DON’T SETTLE. 如果这是你决定终身要做事业，那么一定是你真正热爱的事业。既然是这样为什么还要去平衡工作、学习和生活。如果不是，那你就应去花时间想清楚自己热爱是什么。然后，投入百分之百的时间，努力去拥抱自己真正热爱的事业。行业竞争是非常激烈的，作为创业团队进入的每一个赛道上，都已经有非常多的运动健将，优秀的竞争对手。如果没有做好100分努力的准备，就不要轻易开始，谋定而后动。正是在这样激烈的同业竞争之下，才让我们的科技、文化、教育、社会服务的方方面面在不断进行创新，让我们的生活变得更加美好和便利。其实，在这背后有无数的行业专家和创业团队在百分百的努力付出。
 
-**Inspired by Elon Musk**
+**The Inspirational Story of Elon Musk**
 
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Elon-Musk-Figure-2020.jpg" width=300 alt="Elon Musk" align=right>
 
@@ -59,7 +59,7 @@ Google 机器翻译：
 频繁失败和华尔街投资者预测带来的压力。
 年龄接近50岁。`
 
-**Inspired by Jeff Bezos**
+**The Inspirational Story of Jeff Bezos**
 
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Amazon-CEO-Jeff%20Bezo-2020-08-18.png" width=300 alt="Jeff Bezos" align=right>
 
@@ -94,7 +94,7 @@ Bezos acknowledged his high standards in that 1997 shareholders letter, which he
 He continued: "Such things aren't meant to be easy. We are incredibly fortunate to have this group of dedicated employees whose sacrifices and passion build Amazon.com."
 `
 
-**Inspired by Albert Einstein**
+**The Inspirational Story of Albert Einstein**
 
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Albert-Einstein-2020-08.png" width=300 alt="Jeff Bezos" align=right>
 
@@ -117,6 +117,9 @@ Google 翻译：
 这些只是冰山一角。
 
 但是，它们说明了一个重要事实。 爱因斯坦不仅是个聪明人，而且他坚韧不拔，努力工作，对世界的好奇心和幽默感。`
+
+**The Inspirational Story of Jack Ma**
+
 
 **总结（Conclusion）**
 
