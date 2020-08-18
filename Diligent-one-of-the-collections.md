@@ -94,6 +94,10 @@ Bezos acknowledged his high standards in that 1997 shareholders letter, which he
 He continued: "Such things aren't meant to be easy. We are incredibly fortunate to have this group of dedicated employees whose sacrifices and passion build Amazon.com."
 `
 
+**Inspired by Albert Einstein**
+
+
+
 **总结（Conclusion）**
 
 不论外面创业大环境怎么变化，顺境或逆境，或在风口之上。个人的成就，始终都离不开你自己的勤奋努力。No Complains. 要用积极乐观的工作态度，来面对每天要解决的业务问题。遇到新问题，要能主动学习，或者找小伙伴求教交流。不努力就能得到的东西，必然也容易失去。一夜暴富，中个千万大奖，其实是祸福难料。通过3万个小时，10年的勤奋学习成长，得到的行业专业能力，可以让你受用不尽。每个人都有机会，只要你愿意，都可以成为勤奋的天才。一些小伙伴往往会把失败归因给基因，其实那样是不对的，最新的科学研究已经证明勤奋就可以让你得到天赋同等的效果。一定要学会用成长思维模式（Growth Mindset）去思考设计解决方案，只要你愿意在这一刻开始持续付出努力，一切皆有可能。
