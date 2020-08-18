@@ -60,6 +60,7 @@ Google 机器翻译：
 年龄接近50岁。`
 
 **Inspired by Jeff Bezos**
+
 `
 Jeff Bezos once said that in job interviews he told candidates of 3 ways to work — and that you have to do all 3 at Amazon
 
