@@ -96,7 +96,18 @@ He continued: "Such things aren't meant to be easy. We are incredibly fortunate 
 
 **Inspired by Albert Einstein**
 
+<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Albert-Einstein-Proverbs-2020.jpeg" width=300 alt="Jeff Bezos" align=right>
 
+`
+When Einstein was young, he spent countless hours building houses of cards up to 14 stories, while other children would give up at 4 stories.
+Einstein discovered his own proof of the Pythagoras theorem by accident.
+He spent countless hours over the Summer teaching himself Algebra and Geometry. He was 12.
+While he was working in a lowly patent office, he spent countless hours thinking about various theorems. Eventually, he published four groundbreaking papers in 1905, such as Brownian motion and the equivalence of mass and energy.
+While he was working as a University Lecturer, despite the long grueling hours, he spent time every day working on a new theory- the theory of relativity.
+These are merely the tip of the iceberg.
+
+However, they illustrate an important fact. Einstein was a man who was not just intelligent, he had dogged perseverance, and hard work, an undying curiosity about the world, and a sense of humor.
+`
 
 **总结（Conclusion）**
 
