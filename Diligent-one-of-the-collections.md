@@ -24,6 +24,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **鱼与熊掌不能兼得。** 我认为工作、学习成长和生活是不能区分开的。那么生活与工作怎么做到平衡？在过去，经常被小伙伴问到类似的问题。我的答案是 To figure out what your really love to do. DON’T SETTLE. 如果这是你决定终身要做事业，那么一定是你真正热爱的事业。既然是这样为什么还要去平衡工作、学习和生活。如果不是，那你就应去花时间想清楚自己热爱是什么。然后，投入百分之百的时间，努力去拥抱自己真正热爱的事业。行业竞争是非常激烈的，作为创业团队进入的每一个赛道上，都已经有非常多的运动健将，优秀的竞争对手。如果没有做好100分努力的准备，就不要轻易开始，谋定而后动。正是在这样激烈的同业竞争之下，才让我们的科技、文化、教育、社会服务的方方面面在不断进行创新，让我们的生活变得更加美好和便利。其实，在这背后有无数的行业专家和创业团队在百分百的努力付出。
 
+**Inspired by Elon Musk**
 ![Elon Musk](https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Elon-Musk-2020-08-18.png)
 
 光亮照人的成功背后是全部时间和心情的投入，曾经有记者问 Elon Musk，“怎么复制你的成功？”，Elon Musk 微笑回答，“建议不要学我，真的很辛苦，不容易做到。” 。
@@ -58,6 +59,26 @@ Google 机器翻译：
 频繁失败和华尔街投资者预测带来的压力。
 年龄接近50岁。`
 
+**Inspired by Jeff Bezos**
+`
+Jeff Bezos once said that in job interviews he told candidates of 3 ways to work — and that you have to do all 3 at Amazon
+
+In the 24 years since Amazon was founded, CEO Jeff Bezos has seen his company grow from a modest online bookshop to one of the most valuable companies in the world.
+
+Back in 1997, Bezos was already expecting big things out of his young company. In his annual letter to Amazon shareholders, Bezos described how much effort he expected from his employees.
+
+"When I interview people I tell them, 'You can work long, hard, or smart, but at Amazon.com you can't choose two out of three," Bezos wrote in the 1997 letter.
+
+"Setting the bar high in our approach to hiring has been, and will continue to be, the single most important element of Amazon.com's success."
+
+The New York Times reported in 2015 exactly how bruising the work environment at Amazon could be. Employees were reportedly expected to routinely work late, were encouraged to criticize coworkers' ideas at meetings, and were often found crying at their desks. Amazon disputed many of the claims in the Times investigation, though the newspaper defended its reporting.
+
+Bezos acknowledged his high standards in that 1997 shareholders letter, which he now republishes annually.
+
+"It's not easy to work here," Bezos said. "But we are working to build something important, something that matters to our customers, something that we can all tell our grandchildren about."
+
+He continued: "Such things aren't meant to be easy. We are incredibly fortunate to have this group of dedicated employees whose sacrifices and passion build Amazon.com."
+`
 
 **总结（Conclusion）**
 
