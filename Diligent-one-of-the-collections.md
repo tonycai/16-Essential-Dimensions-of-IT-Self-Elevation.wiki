@@ -98,7 +98,7 @@ He continued: "Such things aren't meant to be easy. We are incredibly fortunate 
 
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Albert-Einstein-Proverbs-2020.jpeg" width=300 alt="Jeff Bezos" align=right>
 
-`
+
 When Einstein was young, he spent countless hours building houses of cards up to 14 stories, while other children would give up at 4 stories.
 Einstein discovered his own proof of the Pythagoras theorem by accident.
 He spent countless hours over the Summer teaching himself Algebra and Geometry. He was 12.
@@ -107,7 +107,16 @@ While he was working as a University Lecturer, despite the long grueling hours, 
 These are merely the tip of the iceberg.
 
 However, they illustrate an important fact. Einstein was a man who was not just intelligent, he had dogged perseverance, and hard work, an undying curiosity about the world, and a sense of humor.
-`
+
+Google 翻译：
+`爱因斯坦年轻时，他花了无数的时间来建造多达14个故事的纸牌屋，而其他孩子则放弃了4个故事。
+爱因斯坦偶然发现了毕达哥拉斯定理的证明。
+在整个暑假期间，他花了无数小时来自学代数和几何。 他12岁。
+当他在一个低等的专利局工作时，他花了无数个小时来思考各种定理。 最终，他于1905年发表了四篇具有开创性的论文，例如布朗运动和质量与能量的等效性。
+在他担任大学讲师的过程中，尽管工作时间很长，但他每天都花时间研究新理论-相对论。
+这些只是冰山一角。
+
+但是，它们说明了一个重要事实。 爱因斯坦不仅是个聪明人，而且他坚韧不拔，努力工作，对世界的好奇心和幽默感。`
 
 **总结（Conclusion）**
 
