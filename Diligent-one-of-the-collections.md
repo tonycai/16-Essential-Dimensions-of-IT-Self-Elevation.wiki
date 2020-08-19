@@ -133,7 +133,8 @@ Google 翻译：
 
 Forrest, a man with low IQ, recounts the early years of his life when he found himself in the middle of key historical events. All he wants now is to be reunited with his childhood sweetheart, Jenny.
 
-这是一个关于平凡人的故事，故事主角 Forrest 小时候曾经因为被认为智商偏低而受到同学的嘲笑
+这是一个关于平凡人的故事，故事主角 Forrest 小时候曾经因为被认为智商偏低而受到同学的嘲笑。尽管他遇到了各种困难，但是他用他自己的方式总是能够克服困难，并且让人为他感动。在他上大学时期，当时的美国政府参与越战，Forrest 也响应感召应征入伍，最后凯旋而归，回到正常的平民生活后，为了生计冒险出海捕虾做渔民，在整个美国北部沿海经营连续超过3年。故事还叙述了 Forrest 的生活如何影响他的陆军中尉 Dan，他的童年梦中情人 Jenny 和他最好的朋友 Bubba 的生活。
+
 
 **总结（Conclusion）**
 
