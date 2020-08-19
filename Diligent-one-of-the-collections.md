@@ -129,9 +129,11 @@ Google 翻译：
 **The Inspirational Story of Forrest Gump (阿甘正传)**
 
 
-<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Forrest%20Gump.jpg" width=300 alt="Jeff Bezos" align=right>
+<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/forrest-gump-life-box-chocolate.jpg" width=300 alt="Jeff Bezos" align=right>
 
 Forrest, a man with low IQ, recounts the early years of his life when he found himself in the middle of key historical events. All he wants now is to be reunited with his childhood sweetheart, Jenny.
+
+这是一个关于平凡人的故事，故事主角 Forrest 小时候曾经因为被认为智商偏低而受到同学的嘲笑
 
 **总结（Conclusion）**
 
