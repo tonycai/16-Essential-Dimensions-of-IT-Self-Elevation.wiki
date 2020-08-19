@@ -125,7 +125,7 @@ Google 翻译：
 
 海博翻译社是马云最初的创业，这家杭州第一家翻译社一开始就面临窘境。第一个月收入700元，而房租是2400元。为了让事业撑下去，马云只能把翻译社的一半店面出租给别人。自己开启第二兼职，背着麻袋去义乌批发鲜花、手电筒、内衣、袜子、工艺品来卖——这看起来还算是个老板。但后来他就不得不上门推销商品，对象包括医院、赤脚医生。英语班的学生也帮他到百货大楼门口发传单、拉横幅、做宣传。受尽了路人白眼，完全没有高大上的翻译公司范儿。往好了说，马云可能通过这个过程很早地了解了小商贩和销售的艰辛，对今后创办电商平台准备了经验。但客观的说，创业的事情真不适合玻璃心的人来干。对了，马云当时还是杭州电子工学院全校课程最多的老师之一，上面说的都是他的业余工作。
 
-Forrest Gump (阿甘正传)
+
 **The Inspirational Story of Forrest Gump (阿甘正传)**
 
 Forrest, a man with low IQ, recounts the early years of his life when he found himself in the middle of key historical events. All he wants now is to be reunited with his childhood sweetheart, Jenny.
