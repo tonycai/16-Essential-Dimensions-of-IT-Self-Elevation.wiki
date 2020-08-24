@@ -28,3 +28,5 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 **组织架构和指挥系统**
 
 **智信仁勇严** 孙子说将德有五，智信仁勇严。
+
+**什么叫气势？** 将充勇而轻敌，卒果敢而乐战，三军之众，百万之师，
