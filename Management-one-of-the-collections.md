@@ -27,4 +27,4 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **组织架构和指挥系统**
 
-**智信仁勇严廉明**
+**智信仁勇严** 孙子说将德有五，智信仁勇严。
