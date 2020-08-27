@@ -12,4 +12,8 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **圣人为腹不为目**
 
+**塞其兑，闭其门，终身不勤。**
+
+**反者道之动**，弱者道之用。天下万物生于有，有生于无。
+
 **大学之道在明明德** 找到明确目标的人，容易做到自我管理。
