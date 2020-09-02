@@ -31,7 +31,6 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 将充勇而轻敌，卒果敢而乐战，三军之众，百万之师，志励青云，气如飘风，声如雷霆，诚积逾而加敌人，此谓气势。气势的关键在于“气机”，气机的关键在于将领。吴起说：“三军之重，百万之师，张设轻重，在于一人，是谓气机。”
 
 
-**人才特征** 
-Traits
+**Good Traits of Candidates** 
 
 Good Traits ：self-encourage, self-discipline, optimism, mutual-trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation, good-work-ethics
