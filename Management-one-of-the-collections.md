@@ -37,4 +37,5 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 **Good Traits of Candidates** 
 
 Good Traits ：self-encourage, self-discipline, optimism, mutual-trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation, good-work-ethics, technical-prowess
+
 思考5分钟，如何在30分钟内测试出候选人是否有组织看重的3项优秀品质，并且要识别候选人的伪装？
