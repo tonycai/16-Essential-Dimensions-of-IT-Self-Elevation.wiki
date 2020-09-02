@@ -34,3 +34,4 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 **人才特征** 
 Traits
 
+Good Traits ：self-encourage, self-discipline, optimism, mutual trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation
