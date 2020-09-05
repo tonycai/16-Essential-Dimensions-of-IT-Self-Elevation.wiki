@@ -39,3 +39,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 Good Traits ：self-encourage, self-discipline, optimism, mutual-trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation, good-work-ethics, technical-prowess
 
 思考5分钟，如何在30分钟内测试出候选人是否有组织看重的3项优秀品质，并且要识别候选人的伪装？
+
+**日常简单任务失败，必须要分析原因，要有治理措施**
+
+任务没有做成，无非就三个原因。一是主观不够重视，潜意识上就忽略，不放在心上。第二是专业能力不够，解决问题不得要领。 第三是主观上就不认同，而且还抵制不执行，观点思想上跟领导就不统一。第一种情况要加强沟通交流，加强指挥系统管理和监督，第二种是平时管理者要多花时间组织安排学习业务能力的任务，有意识的建设人才梯队，第三种要借助组织架构之力， 管理者要会借势，领导力如同转石于千仞之山，不可遏止者，在山不在石也。 
