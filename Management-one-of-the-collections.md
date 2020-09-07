@@ -38,8 +38,9 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 简单任务没有做成，无非就三个原因。一是主观不够重视，潜意识上就忽略，不放在心上。第二是专业能力不够，解决问题不得要领。 第三是主观上就不认同，而且还抵制不执行，观点思想上跟领导就不统一。第一种情况要加强沟通交流，加强指挥系统管理和监督，第二种是平时管理者要多花时间学习自我提升，安排组织有益于业务能力的任务，重视日常练兵操演，有意识的建设人才梯队，第三种要借助组织架构之力， 管理者要会借势，领导力如同转石于千仞之山，不可遏止者，在山不在石也。 
 
 
-**Good Traits of Candidates** 
+**兵无选锋曰北** 
+能带团队的前提，是一定要会选队友。管理者筛选简历要关注三个方面，一是专业能力，二是工作经历，三是职业修养。我们在招人需求发布前都应该为未来的工作伙伴，根据当前岗位要求预设专业能力和人品的画像，以及未来3年候选人和公司业务结合的发展潜力。专业能力和工作经历是相辅相成的，特别是技术岗位更是要求有实际的操作经验，也可以说业务平台决定了技术的专业能力和觉悟，就算是基础素质中等的人，在一个快速成长的业务平台中经历3-5年的技术迭代，他的专业能力一定是比较可靠的。这时，对应候选人的项目经历，再问一些他的技术特长，抓住几个技术细节打破砂锅问到底，同时给候选人施加一定的压力，就可以试出他的自我表述内容真伪成份多少。通过专业能力的考核后，再问问候选人离职的原因和上家公司业务问题。一方面是可以知道他对下一份工作的诉求，也可以进一步验证候选人的工作经历，其次可以知道候选人对上家公司的态度，以及三观是否正确。下面是我总结的候选人的职业修养特质树，根据岗位要求可以进行预设。用人不能求完备，正所谓人无完人。但是一定要会优选，也有长期培养的价值。
 
-Good Traits ：self-encourage, self-discipline, optimism, mutual-trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation, good-work-ethics, technical-prowess
+Good Traits Tree ：Self-encourage（自励）, Self-discipline（自律）, Optimism（乐观）, mutual-trusted, cooperation, devote, curiosity, passionate, endurance, solidarity, confidence, introspection, fortitude, conviction, ideal, diligent, individuation, good-work-ethics, technical-prowess
 
-思考5分钟，如何在30分钟内测试出候选人是否有组织看重的3项优秀品质，并且要识别候选人的伪装？
+思考5分钟，如何在30分钟内测试出候选人是否有组织看重的3项优秀品质，并且要能识别候选人的伪装？
