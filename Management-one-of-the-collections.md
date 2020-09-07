@@ -47,3 +47,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 Good Traits Tree ：Self-encourage（自励）, Self-discipline（自律）, Optimism（乐观）, Mutual-trusted（互信）, Cooperation（合作）, Devote（奉献）, Curiosity（好奇心）, Passionate（激情）, Endurance（体能好能吃苦）, Solidarity（团结）, Confidence（自信）, Introspection（自省）, Fortitude（坚强）, Conviction（信念）, Ideal（理想）, Diligent（勤奋）, Individuation（有个性）, Good-work-ethics（职业道德）, Technical-prowess（技术实力）
 
 思考5分钟，如何在30分钟内测试出候选人是否有组织看重的3项优秀品质，并且要能识别候选人的伪装？
+
+**总结（In Conclusion）**
+
+总结
