@@ -8,7 +8,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **认识自律**
 
-<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Adidas_Running_Statistics_TonyCai_2019.jpg" width=200 alt="Adidas Running Statistics" align=right>
+<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Adidas_Running_Statistics_TonyCai_2019a.jpg" width=200 alt="Adidas Running Statistics" align=right>
 
 想要生活高质量，就要掌握自律。掌握自律，必先认识自律。自律的具体标准就是一年365天，日子过得就像一天一样。每天一次固定打卡完成同样一项任务，并且这项任务一定是违背人性的，例如1-2小时的阅读，背诵50-100个外语单词，慢跑3-6公里等等，如此这般的这样的任务。风雨无阻一年365天，一定要连续签到达成三年。把一件原本是违背人性的任务，变成了一件非常习惯成自然的事情，一件非常让人身心娱悦的事情。总之，原先的偷懒、拖延、容易犯困的症状是可以通过这样的训练方式，得了到很好治理的。众所周知主动学习是一件对自己有利的事情，但是有多少人能把主动学习转变成生活习惯？
 
