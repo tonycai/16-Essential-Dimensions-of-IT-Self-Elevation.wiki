@@ -2,7 +2,7 @@ Title: 管理（Management）
 
 Author: TonyCai， as CTO of the DoNew
 
-Compose Date: 2020-08-28
+Compose Date: August 28, 2020
 
 General Title: 16 Essential Dimensions of IT Self-Elevation
 
