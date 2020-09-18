@@ -3,7 +3,7 @@ Title: 勤奋，十六篇技术文章中的一篇（Diligent, one of the collect
 
 Author: TonyCai， as CTO of the DoNew
 
-Compose Date: 2020-08-15
+Compose Date: August 15, 2020
 
 General Title: 16 Essential Dimensions of IT Self-Elevation
 
