@@ -2,7 +2,7 @@ Title: 自律（Self-discipline）
 
 Author: TonyCai， as CTO of the DoNew
 
-Compose Date: 2020-08-22
+Compose Date: August 22, 2020
 
 General Title: 16 Essential Dimensions of IT Self-Elevation
 
