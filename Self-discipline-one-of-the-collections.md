@@ -35,7 +35,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 同样一句话，是否打动人，是否能引起共振，就要看在什么场景下使用，就像讲到读书修身要做到“日拱一卒 不期而至”。 曾国藩说读书，讲两条，一是每日坚持，坚持读一页一行都行，只要每日都读，精进就快，这叫不疾而速。最怕 鼓起劲来就大干一场会战，过了劲又撂下不管，那就很难完成。日拱一卒，是完成任何工作、实现任何目标理想的关键。成功都靠拱卒，不靠出车，因为没有那么多车可以出。但是很多人只喜欢出车，你跟他说拱卒的事，他就是不爱听。曾国藩说读书的第二条，是一本书未读完，不动下一本书。这样你就不会留下一大堆半途而废没读的书。这就是曾国藩的读书之道吧。
 
-<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/the_first_engineer_of_Amazon.png" align=right>
+<img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/the_first_engineer_of_Amazon.png" width=200 alt="the first engineer of Amazon" align=right>
 
 所谓的成长，就是在日常工作中能够克服一个或几个现实工作中遇到的困难，每天做着看似平凡的工作，通过许多年的工作经验提升效率，积累用户口碑和打磨一个产品、服务或平台。正如“日拱一卒 不期而至”。 照片中的人叫Shel Kaphan，他是全球第一的电商平台亚马逊(Amazon)的1号员工，就是他和另外一位工程师Paul Davis在租用的狭小办公室里用C语言实现的亚马逊电商平台发布上线。现在如今亚马逊在全球拥有超过100万的员工，公司估计超2800亿美元。 
 
