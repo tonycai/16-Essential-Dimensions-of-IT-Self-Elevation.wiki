@@ -7,6 +7,7 @@ Compose Date: July 10, 2019
 General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **Background Story**
+
 Genghis then sent a 500-man caravan of Muslims to establish official trade ties with Khwarezmia. However, Inalchuq, the governor of the Khwarezmian city of Otrar, had the members of the caravan that came from Mongolia arrested, claiming that the caravan was a conspiracy against Khwarezmia. With the ascent of Sultan Muhammad, he executed the entire caravan, and its goods were sold in Bukhara. It seems unlikely, however, that any members of the trade delegation were spies. Nor does it seem likely that Genghis was trying to initiate a conflict with the Khwarezmid Empire with the caravan, considering he was making steady progress against a faltering Jin empire in northern China at that very moment.
 
 Genghis Khan then sent a second group of three ambassadors (one Muslim and two Mongols) to meet the shah himself and demand the caravan at Otrar be set free and the governor is handed over for punishment. The shah had both of the Mongols shaved and had the Muslims beheaded before sending them back to Genghis Khan. Muhammad also ordered the personnel of the caravan to be executed. This was seen as a grave affront to the Khan himself, who considered ambassadors "as sacred and inviolable". This led Genghis Khan to attack the Khwarezmian dynasty. 
