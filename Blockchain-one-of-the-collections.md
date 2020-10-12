@@ -8,7 +8,7 @@ General Title: 16 Essential Dimensions of IT Self-Elevation
 
 **Background Story**
 
-**认识区块链**
+**Illustrate to Blockchain**
 <p>
 <img src="https://github.com/tonycai/16-Essential-Dimensions-of-IT-Self-Elevation/blob/master/Recognize-Blockchain-how-to-shocked-the-Real-World/Recognize-Blockchain-how-to-shocked-the-Real-World-P1.PNG" width="90%" alt="Recognize Blockchain how to shocked the Real World" align=center>
 </p>
