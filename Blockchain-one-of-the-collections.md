@@ -1,4 +1,4 @@
-Title: 区块链（Blockchain）- Recognize Blockchain how to shocked the Real World
+Title: Blockchain（区块链）- Recognize Blockchain how to shocked the Real World
 
 Author: TonyCai， as CTO of the DoNew
 
