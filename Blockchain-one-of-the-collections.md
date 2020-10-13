@@ -97,3 +97,7 @@ However, the greatest leader of worldwide in that era, such as Genghis Khan who
 </p>
 
 **In Conclusion**
+
+One of the most visible benefits blockchains offers Enterprise is a quick minimize raw material trade consensus costs. minimize costs not is means nill cost. Technology is a blade, it has nothing goodness or evil. A promising direction is taken by who to use it and how to use it. I really believe we would find out everything in the Blockchain world in the next 20 years. and hope to you could grasp the opportunities in this technology revolution. 
+
+This is just the beginning. 
