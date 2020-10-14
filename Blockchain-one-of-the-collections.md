@@ -97,6 +97,7 @@ However, the greatest leader of worldwide in that era, such as Genghis Khan who 
 </p>
 
 **In Conclusion**
+
 The consensus mechanism is the key to the social collaboration relation, such as religion, the regime, ethnic, and a blood relative. complementarily, Blockchain is a new low-cost solution for a consensus mechanism. and minimize costs not is means nill cost, you should know nothing is free, nothing is easy.
 
 One of the most visible benefits blockchains offers Enterprise is a quick minimize raw material trade consensus costs. Technology is a blade or ladder, it has nothing goodness or evil. A promising direction is taken by who to use it and how to use it. I really believe everything will be found in the Blockchain world in the next 20 years. and hope to you could grasp the opportunities in this technology revolution. 
