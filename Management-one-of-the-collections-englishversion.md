@@ -34,7 +34,7 @@ On one day when he went hunting with his father, he suddenly shot an arrow at hi
 
 Why do modern armies still cannot do without standing in order, walking in formation and folding blankets? Because they need to develop orderly which is a form of "taming". Enterprises, especially the manufacturing and service type need to form conditioned reflexes to their employees via certain forms.
 
-## To weaken the enemy's morale, disrupt and shake their determination of the fight.
+## To weaken the enemy's morale, disrupt and shake their determination
 
 Enlivened with boldness and courage, eager to face the challenged and determined to fight in joy, the armies of the three gathered together with hundreds of thousands of soldiers, all of them driven by the same ambition and exhorted to pursue as a flight of floating clouds in the sky. With their voices roaring like thunder, their combined might was greater than that of the enemies combined, and such was the momentum they had created. 
 
