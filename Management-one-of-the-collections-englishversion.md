@@ -66,6 +66,15 @@ There are three reasons why simple tasks are not accomplished. First, the subjec
 
 In the first case, communication should be strengthened, and the leadership system management and supervision should be strengthened. In the second case, the manager should spend more time learning and self-improvement on a daily basis. Organizational tasks that are beneficial to business capabilities should be arranged, daily exercises should be valued, and talent ladders should be consciously built. In the third case, with the help of the organizational structure, the manager should be able to take advantage of his leadership, just like "a stone in a thousand-foot mountain can not be stopped, it is in the mountain but not in the stone."
 
+## No backbones in the team, it must lead to failure
+
+The ability to lead a team is predicated on being able to select team members. Managers should first be clear on the objectives and final mission of the stage, and secondly pay attention to three aspects when selecting candidate resumes: first, professional competence; second, work experience; and third, professional accomplishment. Before we publish our recruitment demands, we should have a pre-defined portrait of the professional and personal qualities for our future working partners, as well as the potential development of the candidate and the company's business over the next three years. Professional ability and work experience complement each other, especially in technical positions which require actual operational experience. It can also be said that the business platform determines the professional competence and insight of technology - even if someone has average basic quality, after a technology iteration of 3-5 years in a rapidly growing business platform, their professional ability is certainly relatively reliable.
+
+At this point, by asking the candidate about specific experiences related to the job role, diving deeper into some of the technical details to verify the truth of their statements and putting certain pressure on them to reveal more about their abilities, one can assess the candidate's self-description. After evaluating their technical skills, one can ask about the reasons behind their leaving their previous company and their attitude towards the business. As Jack Ma stated, it's usually either a financial issue, or a personal matter. 
+
+While the financial aspect is of clear importance, the emotional aspect is yet more significant. This question may not only identify the candidate's needs for the next job position, but also provide further verification of their previous job experience, their attitude towards the former company and their overall moral principles. 
+
+Below is my summary of the candidate's professional attributes. According to the requirements of the job position, it can be established through a set of presettings. One shouldn't ask the candidate to be perfect, as the adage goes: nobody is perfect. Nevertheless, decision makers should be skilled at choosing the right person, as that is what ensures long-term growth.
 
 ## In Conclusion
 
