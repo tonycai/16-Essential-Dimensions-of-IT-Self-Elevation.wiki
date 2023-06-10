@@ -48,6 +48,7 @@ The most renowned war tactic for seizing the enemy’s morale was the Battle of 
 
 By learning from this example, we must think from the perspective of the leader of the Qi army, reflect on the failures, and figure out how to prevent being demoralized. How do we avert being stripped of morale? And if we discover that we have already been stripped of morale, what steps should we take to resolve it?
 
+## The core task of a leader
 
 ## In Conclusion
 
